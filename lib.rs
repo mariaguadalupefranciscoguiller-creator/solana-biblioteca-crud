@@ -1,5 +1,4 @@
 use anchor_lang::prelude::*;
-
 // DOCUMENTACIÓN DEL PROYECTO:
 // Este programa es un sistema de Gestión de Biblioteca (CRUD).
 // Utiliza PDAs (Program Derived Addresses) para que cada usuario tenga su propia cuenta.
